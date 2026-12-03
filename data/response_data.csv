@@ -1,0 +1,51 @@
+id,faculty,role,career_stage,years_experience,response
+1,Engineering,Research Assistant,Early Career,1,Learning Python for data analysis.
+2,Engineering,PhD Student,Early Career,2,Building programming skills for research.
+3,Medicine,PhD Student,Early Career,3,Finding suitable supervision and research training.
+4,Arts,Research Assistant,Early Career,1,Precarious contracts and uncertainty about future employment.
+5,Business,Research Fellow,Early Career,4,Competition for limited sources of funding.
+6,Design,Research Assistant,Early Career,2,Learning new software tools for analysis.
+7,Medicine,Postdoctoral Researcher,Early Career,3,PRECARIOUS CONTRACTS and uncertainty about future employment.
+8,Engineering,Research Fellow,Early Career,5,Finding funding to establish an independent research programme.
+9,Business,Postdoctoral Researcher,Early Career,2,Competition for limited Sources of Funding.
+10,Arts,PhD Student,Early Career,2,
+11,Medicine,Research Assistant,Early Career,1,Learning statistical programming.
+12,Design,PhD Student,Early Career,3,Developing data analysis skills.
+13,Business,Research Assistant,Early Career,2,Short-term contracts make long-term planning difficult.
+14,Engineering,Postdoctoral Researcher,Early Career,4,Securing my first independent funding award.
+15,Arts,Research Fellow,Early Career,5,Competition for funding and job insecurity.
+16,Engineering,Lecturer,Mid Career,8,Balancing teaching and research commitments.
+17,Business,Lecturer,Mid Career,7,Competition for research funding and grant deadlines.
+18,Medicine,Research Fellow,Mid Career,6,Recruiting participants for research studies.
+19,Design,Lecturer,Mid Career,9,Managing large volumes of data.
+20,Arts,Lecturer,Mid Career,11,Finding enough time for research alongside teaching.
+21,Engineering,Lecturer,Mid Career,10,Protecting time for research during busy teaching periods.
+22,Business,Research Fellow,Mid Career,7,Finding collaborators with the right expertise.
+23,Medicine,Lecturer,Mid Career,9,Preparing data for analysis takes too much time.
+24,Arts,Research Fellow,Mid Career,5,Competition for limited sources of funding.
+25,Design,Lecturer,Mid Career,8,
+26,Engineering,Senior Research Fellow,Mid Career,12,Writing funding applications takes significant time.
+27,Business,Lecturer,Mid Career,9,Finding enough time for research while teaching large classes.
+28,Medicine,Research Fellow,Mid Career,8,Competition for grant funding is increasing.
+29,Arts,Lecturer,Mid Career,10,Balancing administrative responsibilities with research time.
+30,Design,Research Fellow,Mid Career,6,Finding collaborators across multiple disciplines.
+31,Engineering,Professor,Senior,24,Administrative responsibilities reduce time available for research.
+32,Business,Professor,Senior,22,Finding enough time for research alongside leadership duties.
+33,Medicine,Professor,Senior,27,Managing large collaborative research programmes.
+34,Arts,Professor,Senior,25,Securing long-term funding for research infrastructure.
+35,Design,Professor,Senior,21,Managing large interdisciplinary research teams.
+36,Engineering,Professor,Senior,28,Not having enough time for research alongside teaching.
+37,Business,Professor,Senior,20,Supporting and mentoring early-career researchers.
+38,Medicine,Professor,Senior,30,Managing research funding across multiple projects.
+39,Arts,Professor,Senior,26,Competition for major funding opportunities.
+40,Design,Professor,Senior,23,
+41,Engineering,Professor,Senior,29,Administrative workload leaves little time for research.
+42,Business,Professor,Senior,24,Finding time for research while managing a department.
+43,Medicine,Professor,Senior,31,Managing large-scale funding portfolios.
+44,Arts,Professor,Senior,27,Securing sustainable funding for research support staff.
+45,Design,Professor,Senior,22,Leading large interdisciplinary collaborations.
+46,Engineering,Professor,Senior,25,Supporting researchers while protecting time for research.
+47,Business,Professor,Senior,21,Competition for strategic funding opportunities.
+48,Medicine,Professor,Senior,29,Managing complex multi-site research studies.
+49,Arts,Professor,Senior,28,Administrative responsibilities impact research productivity.
+50,Design,Professor,Senior,24,Balancing leadership responsibilities with research time.
